@@ -1,6 +1,6 @@
 # Kalkış Kodu ayarları. Her satır: anahtar;değer. # ile başlayan satırlar açıklamadır.
 # Bu dosya herkese açıktır: öğrenci adı, numarası ya da grup yazma.
-minVersion;1.2
+minVersion;1.3
 # on: açık, off: kapalı
 game;on
 # açık son görev, bölüm.görev (6.4: hepsi)
@@ -11,6 +11,10 @@ reflectionAttempts;10
 reflectionMinChars;100
 idleMinutes;3
 miniGames;on
+# on: görevin başında kavram bilgisi görünür
+conceptInfo;off
+# on: editör hatanın nedenini de yazar, off: yalnızca türünü ve satırını
+errorDetail;off
 # kayıtlara yazılan oturum adı
 session;pilot
 # on: yalnızca E-Tablodaki Katılımcılar sayfasında yazan numaralar girebilir
