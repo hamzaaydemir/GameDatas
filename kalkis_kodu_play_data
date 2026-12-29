@@ -2,11 +2,11 @@
 # Bu dosya herkese açıktır: öğrenci adı, numarası ya da grup yazma.
 minVersion;1.2
 # on: açık, off: kapalı
-game;on
+game;off
 # açık son görev, bölüm.görev (6.4: hepsi)
 lastOpenMission;6.4
 stuckSolutionMinutes;20
-reflectionMinutes;5
+reflectionMinutes;1
 reflectionAttempts;10
 reflectionMinChars;100
 idleMinutes;3
