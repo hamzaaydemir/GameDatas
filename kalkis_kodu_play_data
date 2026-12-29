@@ -2,7 +2,7 @@
 # Bu dosya herkese açıktır: öğrenci adı, numarası ya da grup yazma.
 minVersion;1.2
 # on: açık, off: kapalı
-game;off
+game;on
 # açık son görev, bölüm.görev (6.4: hepsi)
 lastOpenMission;6.4
 stuckSolutionMinutes;20
