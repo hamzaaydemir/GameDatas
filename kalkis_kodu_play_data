@@ -5,8 +5,8 @@ minVersion;1.5
 game;on
 # açık son görev, bölüm.görev (6.4: hepsi)
 lastOpenMission;6.4
-stuckSolutionMinutes;20
-reflectionMinutes;3
+stuckSolutionMinutes;10
+reflectionMinutes;1
 reflectionAttempts;10
 reflectionMinChars;100
 idleMinutes;3
